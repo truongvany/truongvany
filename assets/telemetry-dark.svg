@@ -1,0 +1,103 @@
+<svg width="1000" height="206" viewBox="0 0 1000 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live GitHub Telemetry and Language Distribution for truongvany">
+  <defs>
+    <linearGradient id="telBg_dark" x1="0" y1="0" x2="492" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A101F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="telStroke_dark" x1="0" y1="0" x2="492" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="langBarClip_dark">
+      <rect x="0" y="0" width="444" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <!-- LEFT BENTO: LIVE GITHUB TELEMETRY -->
+  <g transform="translate(0, 1)">
+    <rect width="492" height="204" rx="16" fill="url(#telBg_dark)" stroke="url(#telStroke_dark)" stroke-width="1.1"/>
+    <circle cx="28" cy="28" r="4" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="32" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">GITHUB TELEMETRY</text>
+    <text x="468" y="32" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.2">SYNCED 2026-12-09</text>
+
+    <!-- 2x2 Stat Tiles -->
+    <g transform="translate(24, 50)">
+      <!-- Tile 1 -->
+      <rect x="0" y="0" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
+      <text x="16" y="23" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">PUBLIC REPOS</text>
+      <text x="16" y="47" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">20</text>
+
+      <!-- Tile 2 -->
+      <rect x="230" y="0" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
+      <text x="246" y="23" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">STARS EARNED</text>
+      <text x="246" y="47" fill="#22D3EE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">1</text>
+
+      <!-- Tile 3 -->
+      <rect x="0" y="72" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
+      <text x="16" y="95" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">LANGUAGES USED</text>
+      <text x="16" y="119" fill="#818CF8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">15</text>
+
+      <!-- Tile 4 -->
+      <rect x="230" y="72" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
+      <text x="246" y="95" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">BUILDING SINCE</text>
+      <text x="246" y="119" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">2022</text>
+    </g>
+  </g>
+
+  <!-- RIGHT BENTO: LANGUAGE DISTRIBUTION -->
+  <g transform="translate(508, 1)">
+    <rect width="492" height="204" rx="16" fill="url(#telBg_dark)" stroke="url(#telStroke_dark)" stroke-width="1.1"/>
+    <rect x="24" y="21" width="3" height="14" rx="1.5" fill="#818CF8"/>
+    <text x="35" y="32" fill="#A5B4FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">CODEBASE LANGUAGES</text>
+    <text x="468" y="32" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.2">@truongvany</text>
+
+    <!-- Stacked Progress Bar -->
+    <g transform="translate(24, 56)">
+      <rect x="0" y="0" width="444" height="12" rx="6" fill="#131E33"/>
+      <g clip-path="url(#langBarClip_dark)">
+        <rect x="0.0" y="0" width="104.0" height="12" fill="#FBBF24"/>
+        <rect x="104.0" y="0" width="100.4" height="12" fill="#38BDF8"/>
+        <rect x="204.4" y="0" width="83.3" height="12" fill="#C084FC"/>
+        <rect x="287.7" y="0" width="55.7" height="12" fill="#F472B6"/>
+        <rect x="343.4" y="0" width="35.4" height="12" fill="#A5B4FC"/>
+        <rect x="378.7" y="0" width="65.3" height="12" fill="#64748B"/>
+      </g>
+    </g>
+
+    <!-- Legend -->
+    
+    <g transform="translate(24, 96)">
+      <circle cx="5" cy="5" r="4" fill="#FBBF24"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">23.4%</text>
+    </g>
+    <g transform="translate(258, 96)">
+      <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">22.6%</text>
+    </g>
+    <g transform="translate(24, 124)">
+      <circle cx="5" cy="5" r="4" fill="#C084FC"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">CSS</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">18.8%</text>
+    </g>
+    <g transform="translate(258, 124)">
+      <circle cx="5" cy="5" r="4" fill="#F472B6"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">HTML</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">12.5%</text>
+    </g>
+    <g transform="translate(24, 152)">
+      <circle cx="5" cy="5" r="4" fill="#A5B4FC"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">PHP</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">8.0%</text>
+    </g>
+    <g transform="translate(258, 152)">
+      <circle cx="5" cy="5" r="4" fill="#64748B"/>
+      <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">Other</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">14.7%</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg width="1000" height="224" viewBox="0 0 1000 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Trương Văn Ý — Education and Core Engineering Domains">
+  <defs>
+    <linearGradient id="cardBgD" x1="0" y1="0" x2="492" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A101F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cardStrokeD" x1="0" y1="0" x2="492" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT BENTO CARD: PROFILE & EDUCATION -->
+  <g transform="translate(0, 1)">
+    <rect width="492" height="222" rx="16" fill="url(#cardBgD)" stroke="url(#cardStrokeD)" stroke-width="1.1"/>
+    <rect x="24" y="22" width="3" height="14" rx="1.5" fill="#22D3EE"/>
+    <text x="35" y="33" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.8">01 // PROFILE &amp; EDUCATION</text>
+
+    <text x="24" y="66" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="16.5" font-weight="700">University of Education — UED (UD)</text>
+    <text x="24" y="88" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13">B.Sc. in Information Technology  ·  Da Nang, Vietnam</text>
+
+    <line x1="24" y1="106" x2="468" y2="106" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="24" y="130" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.2">
+      Algorithmic problem solver turned fullstack builder — combining
+    </text>
+    <text x="24" y="150" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.2">
+      competitive programming rigor with modern web engineering,
+    </text>
+    <text x="24" y="170" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.2">
+      applied machine learning, and embedded IoT prototyping.
+    </text>
+
+    <!-- Bottom Metadata Pill -->
+    <rect x="24" y="185" width="218" height="24" rx="6" fill="#131F36" stroke="#38BDF8" stroke-opacity="0.25"/>
+    <text x="133" y="201" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.5" font-weight="600">OLYMPIAD IN INFORMATICS · PRO</text>
+
+    <rect x="252" y="185" width="122" height="24" rx="6" fill="#191B38" stroke="#818CF8" stroke-opacity="0.28"/>
+    <text x="313" y="201" text-anchor="middle" fill="#C7D2FE" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.5" font-weight="600">ALIAS: ATOMIC Y</text>
+  </g>
+
+  <!-- RIGHT BENTO CARD: CORE ENGINEERING DOMAINS -->
+  <g transform="translate(508, 1)">
+    <rect width="492" height="222" rx="16" fill="url(#cardBgD)" stroke="url(#cardStrokeD)" stroke-width="1.1"/>
+    <rect x="24" y="22" width="3" height="14" rx="1.5" fill="#818CF8"/>
+    <text x="35" y="33" fill="#A5B4FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.8">02 // CORE ENGINEERING DOMAINS</text>
+
+    <!-- Domain 1 -->
+    <g transform="translate(24, 52)">
+      <circle cx="6" cy="9" r="3.5" fill="#22D3EE"/>
+      <text x="20" y="13" fill="#F1F5F9" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" font-weight="700">Fullstack Web Architecture</text>
+      <text x="20" y="30" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12">TypeScript, React, Node.js, Express &amp; realtime Socket.IO systems</text>
+    </g>
+
+    <!-- Domain 2 -->
+    <g transform="translate(24, 94)">
+      <circle cx="6" cy="9" r="3.5" fill="#818CF8"/>
+      <text x="20" y="13" fill="#F1F5F9" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" font-weight="700">Backend APIs &amp; Data Systems</text>
+      <text x="20" y="30" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12">RESTful design, JWT auth, relational &amp; NoSQL query optimization</text>
+    </g>
+
+    <!-- Domain 3 -->
+    <g transform="translate(24, 136)">
+      <circle cx="6" cy="9" r="3.5" fill="#C084FC"/>
+      <text x="20" y="13" fill="#F1F5F9" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" font-weight="700">Applied AI &amp; Machine Learning</text>
+      <text x="20" y="30" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12">Python ML pipelines, predictive modeling, Scikit-learn &amp; TensorFlow</text>
+    </g>
+
+    <!-- Domain 4 -->
+    <g transform="translate(24, 178)">
+      <circle cx="6" cy="9" r="3.5" fill="#34D399"/>
+      <text x="20" y="13" fill="#F1F5F9" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" font-weight="700">IoT &amp; Connected Hardware</text>
+      <text x="20" y="30" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12">ESP32/ESP8266 firmware, Arduino sensors &amp; cloud telemetry</text>
+    </g>
+  </g>
+</svg>

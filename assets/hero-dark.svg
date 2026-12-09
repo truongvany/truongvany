@@ -1,0 +1,335 @@
+<svg width="1000" height="340" viewBox="0 0 1000 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trương Văn Ý — Atomic Y | Fullstack Developer, AI/ML Engineer, IoT Builder">
+  <defs>
+    <!-- Deep Space Canvas -->
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1000" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="52%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#0D1429"/>
+    </linearGradient>
+
+    <!-- Subtle Bento Frame Border -->
+    <linearGradient id="frameBorder" x1="0" y1="0" x2="1000" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Nebula Glows -->
+    <radialGradient id="nebulaMain" cx="0.765" cy="0.5" r="0.38">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaLeft" cx="0.12" cy="0.18" r="0.35">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="28%" stop-color="#67E8F9"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="planetCyan" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="45%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </radialGradient>
+
+    <radialGradient id="planetIndigo" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="45%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </radialGradient>
+
+    <radialGradient id="planetViolet" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#F5D0FE"/>
+      <stop offset="45%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#6B21A8"/>
+    </radialGradient>
+
+    <radialGradient id="saturnGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </radialGradient>
+
+    <!-- Orbit Stroke Gradients -->
+    <linearGradient id="orbit1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="orbit2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="orbit3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Name Typography Gradient -->
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="390" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <!-- Shooting Star Gradient -->
+    <linearGradient id="cometGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#BAE6FD" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Subtle Engineering Dot Grid Pattern -->
+    <pattern id="spaceGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="coreBlur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <!-- Clip Frame -->
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="998" height="338" rx="20"/>
+    </clipPath>
+
+    <!-- Orbital Motion Paths (Centered at 0,0 inside translated group) -->
+    <path id="pathOuterSolar" d="M -178,0 A 178,70 0 1,0 178,0 A 178,70 0 1,0 -178,0"/>
+    <path id="pathAtom1" d="M -126,0 A 126,46 0 1,0 126,0 A 126,46 0 1,0 -126,0"/>
+    <path id="pathAtom2" d="M -126,0 A 126,46 0 1,0 126,0 A 126,46 0 1,0 -126,0"/>
+    <path id="pathAtom3" d="M -112,0 A 112,42 0 1,0 112,0 A 112,42 0 1,0 -112,0"/>
+    <path id="pathInnerMoon" d="M -62,0 A 62,62 0 1,0 62,0 A 62,62 0 1,0 -62,0"/>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Canvas & Atmospheric Nebulae -->
+    <rect width="1000" height="340" fill="url(#bgDark)"/>
+    <rect width="1000" height="340" fill="url(#spaceGrid)"/>
+    <rect width="1000" height="340" fill="url(#nebulaLeft)"/>
+    <rect width="1000" height="340" fill="url(#nebulaMain)">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Deep Starfield (Multi-layer Twinkling) -->
+    <g id="starfield">
+      <circle cx="48" cy="36" r="1.1" fill="#E2E8F0"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="142" cy="24" r="1.4" fill="#7DD3FC"><animate attributeName="opacity" values="0.8;0.25;0.8" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="268" cy="44" r="0.9" fill="#CBD5E1" opacity="0.45"/>
+      <circle cx="385" cy="28" r="1.2" fill="#C4B5FD"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="5.1s" repeatCount="indefinite"/></circle>
+      <circle cx="478" cy="52" r="1.5" fill="#E0F2FE"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="534" cy="22" r="1.0" fill="#94A3B8" opacity="0.5"/>
+      <circle cx="595" cy="64" r="1.3" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="645" cy="30" r="1.1" fill="#FFFFFF"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="718" cy="18" r="1.5" fill="#A5B4FC"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="842" cy="28" r="1.2" fill="#7DD3FC"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="4.4s" repeatCount="indefinite"/></circle>
+      <circle cx="928" cy="46" r="1.6" fill="#FFFFFF"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="964" cy="96" r="1.1" fill="#C084FC"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.8s" repeatCount="indefinite"/></circle>
+      <circle cx="562" cy="148" r="1.0" fill="#E2E8F0"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="245" r="1.3" fill="#7DD3FC"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.1s" repeatCount="indefinite"/></circle>
+      <circle cx="592" cy="296" r="1.4" fill="#E0E7FF"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.3s" repeatCount="indefinite"/></circle>
+      <circle cx="662" cy="316" r="1.0" fill="#94A3B8" opacity="0.55"/>
+      <circle cx="798" cy="318" r="1.5" fill="#38BDF8"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="4.7s" repeatCount="indefinite"/></circle>
+      <circle cx="894" cy="294" r="1.2" fill="#FFFFFF"><animate attributeName="opacity" values="0.85;0.25;0.85" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="956" cy="252" r="1.4" fill="#C4B5FD"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="5.0s" repeatCount="indefinite"/></circle>
+      <circle cx="972" cy="176" r="1.0" fill="#CBD5E1" opacity="0.5"/>
+      <circle cx="44" cy="306" r="1.1" fill="#7DD3FC" opacity="0.45"/>
+      <circle cx="312" cy="318" r="1.2" fill="#C084FC"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.4s" repeatCount="indefinite"/></circle>
+      <circle cx="445" cy="298" r="0.9" fill="#E2E8F0" opacity="0.4"/>
+      <circle cx="870" cy="84" r="1.0" fill="#E0F2FE" opacity="0.6"/>
+      <circle cx="635" cy="238" r="1.1" fill="#A5B4FC" opacity="0.55"/>
+    </g>
+
+    <!-- Shooting Stars / Comets -->
+    <g opacity="0">
+      <line x1="0" y1="0" x2="72" y2="0" stroke="url(#cometGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="72" cy="0" r="1.8" fill="#FFFFFF"/>
+      <animateTransform attributeName="transform" type="translate" from="470 28" to="950 185" dur="2.1s" begin="1.2s; 9.2s; 17.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.95;0.75;0;0;0;0;0" keyTimes="0;0.05;0.14;0.22;0.28;0.5;0.75;0.9;1" dur="8s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="rotate(24 580 55)" opacity="0">
+      <line x1="0" y1="0" x2="54" y2="0" stroke="url(#cometGrad)" stroke-width="1.2" stroke-linecap="round"/>
+      <animateTransform attributeName="transform" type="translate" from="610 18" to="980 155" dur="1.7s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0;0.85;0;0;0" keyTimes="0;0.45;0.5;0.57;0.64;0.85;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- ============================================================ -->
+    <!-- SPINNING ATOMIC COSMOS (Right Focal System at 765, 170)      -->
+    <!-- ============================================================ -->
+    <g transform="translate(765, 170)">
+      <!-- Slow Rotating Celestial Astrolabe / Star Compass Ring -->
+      <g opacity="0.4">
+        <circle r="154" stroke="#38BDF8" stroke-width="0.7" stroke-dasharray="2 8"/>
+        <circle r="164" stroke="#818CF8" stroke-width="0.5" stroke-dasharray="14 26 4 26"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="96s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Counter-Rotating Inner Galactic Halo Ring -->
+      <g opacity="0.35">
+        <circle r="92" stroke="#C084FC" stroke-width="0.65" stroke-dasharray="3 10"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="64s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Outer Planetary Orbit (Tilted 3D Solar Plane with Ringed Planet + Comet) -->
+      <g transform="rotate(-16)">
+        <ellipse rx="178" ry="70" stroke="url(#orbit3)" stroke-width="1.15" stroke-dasharray="6 5" opacity="0.55"/>
+
+        <!-- Saturn-like Ringed Planet -->
+        <g filter="url(#softGlow)">
+          <ellipse rx="13" ry="4.2" fill="none" stroke="#BAE6FD" stroke-width="1.2" transform="rotate(-18)" opacity="0.85"/>
+          <circle r="6.2" fill="url(#saturnGrad)"/>
+          <path d="M -12.5,1.2 A 13,4.2 -18 0,0 12.5,-1.2" fill="none" stroke="#E0F2FE" stroke-width="1.3" opacity="0.9"/>
+          <animateMotion dur="26s" repeatCount="indefinite" rotate="0">
+            <mpath href="#pathOuterSolar"/>
+          </animateMotion>
+        </g>
+
+        <!-- Opposite Ice Planet -->
+        <g>
+          <circle r="3.4" fill="#A5B4FC" opacity="0.9"/>
+          <circle r="6.5" fill="#818CF8" opacity="0.22"/>
+          <animateMotion dur="26s" begin="-13s" repeatCount="indefinite">
+            <mpath href="#pathOuterSolar"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Atomic Orbital Ring 1 (-28 deg) -->
+      <g transform="rotate(-28)">
+        <ellipse rx="126" ry="46" stroke="url(#orbit1)" stroke-width="1.45" opacity="0.88"/>
+        <g filter="url(#softGlow)">
+          <circle r="5.2" fill="url(#planetCyan)"/>
+          <circle r="9.5" fill="#22D3EE" opacity="0.24"/>
+          <animateMotion dur="7.5s" repeatCount="indefinite">
+            <mpath href="#pathAtom1"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Atomic Orbital Ring 2 (+32 deg) -->
+      <g transform="rotate(32)">
+        <ellipse rx="126" ry="46" stroke="url(#orbit2)" stroke-width="1.45" opacity="0.85"/>
+        <g filter="url(#softGlow)">
+          <circle r="4.8" fill="url(#planetIndigo)"/>
+          <circle r="9" fill="#818CF8" opacity="0.25"/>
+          <animateMotion dur="9.8s" begin="-3.2s" repeatCount="indefinite">
+            <mpath href="#pathAtom2"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Atomic Orbital Ring 3 (+86 deg) -->
+      <g transform="rotate(86)">
+        <ellipse rx="112" ry="42" stroke="url(#orbit3)" stroke-width="1.25" opacity="0.78"/>
+        <g filter="url(#softGlow)">
+          <circle r="4.4" fill="url(#planetViolet)"/>
+          <circle r="8.5" fill="#C084FC" opacity="0.24"/>
+          <animateMotion dur="11.6s" begin="-6.1s" repeatCount="indefinite">
+            <mpath href="#pathAtom3"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Inner Circular Energy Orbit with Fast Electron -->
+      <g opacity="0.85">
+        <circle r="62" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.35"/>
+        <g filter="url(#softGlow)">
+          <circle r="3.2" fill="#FFFFFF"/>
+          <circle r="6.5" fill="#38BDF8" opacity="0.35"/>
+          <animateMotion dur="5.2s" repeatCount="indefinite">
+            <mpath href="#pathInnerMoon"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Central Atomic Y Energy Nucleus -->
+      <circle r="36" fill="url(#coreGlow)" filter="url(#coreBlur)" opacity="0.72">
+        <animate attributeName="r" values="32;40;32" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.58;0.86;0.58" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Rotating Geometric Core Ring -->
+      <g>
+        <circle r="24" fill="#070D1D" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.75"/>
+        <circle r="29" fill="none" stroke="#818CF8" stroke-width="0.9" stroke-dasharray="10 8" stroke-opacity="0.7">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Crisp Atomic Y Monogram Inside Nucleus -->
+        <path d="M -7.5,-8.5 L 0,1 L 7.5,-8.5 M 0,1 L 0,10" stroke="#E0F2FE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
+      </g>
+    </g>
+
+    <!-- ============================================================ -->
+    <!-- LEFT FOREGROUND: MODERN ENGINEERING TYPOGRAPHY               -->
+    <!-- ============================================================ -->
+    <g transform="translate(54, 48)">
+      <!-- Live Status Pill -->
+      <rect x="0" y="0" width="248" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="16" cy="14" r="7.5" fill="#22D3EE" opacity="0.22">
+        <animate attributeName="r" values="4.5;9.5;4.5" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;0;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="18" fill="#BAE6FD" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.9">OPEN TO COLLAB · DA NANG, VN</text>
+
+      <!-- Brand Identity Eyebrow -->
+      <text x="2" y="64" fill="#818CF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="600" letter-spacing="2.4">ATOMIC Y // SOFTWARE ENGINEER</text>
+
+      <!-- Primary Display Name -->
+      <text x="0" y="118" fill="url(#nameGrad)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Trương Văn Ý</text>
+
+      <!-- Role Pills Row -->
+      <g transform="translate(0, 138)">
+        <rect x="0" y="0" width="142" height="28" rx="8" fill="#131D33" stroke="#38BDF8" stroke-opacity="0.3"/>
+        <text x="71" y="18" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12" font-weight="600">Fullstack Developer</text>
+
+        <rect x="152" y="0" width="118" height="28" rx="8" fill="#171936" stroke="#818CF8" stroke-opacity="0.35"/>
+        <text x="211" y="18" text-anchor="middle" fill="#E0E7FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12" font-weight="600">AI / ML Engineer</text>
+
+        <rect x="280" y="0" width="96" height="28" rx="8" fill="#1E1736" stroke="#C084FC" stroke-opacity="0.35"/>
+        <text x="328" y="18" text-anchor="middle" fill="#F3E8FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12" font-weight="600">IoT Builder</text>
+      </g>
+
+      <!-- Concise Positioning Statement -->
+      <text x="2" y="196" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="14.5" font-weight="400">
+        Building resilient fullstack systems, applied machine learning,
+      </text>
+      <text x="2" y="217" fill="#94A3B8" font-family="'Segoe UI',-apple-system,sans-serif" font-size="14.5" font-weight="400">
+        and connected IoT products that solve real-world problems.
+      </text>
+
+      <!-- Subtle Divider & Telemetry Coordinates -->
+      <line x1="0" y1="238" x2="430" y2="238" stroke="#1E293B" stroke-width="1"/>
+      <text x="2" y="258" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" letter-spacing="0.6">
+        <tspan fill="#38BDF8">UED-UD</tspan> · B.Sc. Information Technology   <tspan fill="#475569">|</tspan>   <tspan fill="#A5B4FC">16.0544° N, 108.2022° E</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="998" height="338" rx="20" stroke="url(#frameBorder)" stroke-width="1.2"/>
+</svg>

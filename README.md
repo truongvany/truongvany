@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ====================================================================== -->
-<!-- HERO BANNER: ATOMIC COSMOS (3D Animated SVG · Dark & Light Mode)       -->
+<!-- HERO BANNER: KINETIC SUPERNOVA + OBSERVATORY HUD (Dark & Light Mode)   -->
 <!-- ====================================================================== -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
@@ -38,27 +38,37 @@
   -->
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" alt="" width="100%" />
+</picture>
+
 </div>
 
-<br />
-
 <!-- ====================================================================== -->
-<!-- ABOUT & CORE DOMAINS (Bento SVG · Dark & Light Mode)                   -->
+<!-- 01 // ATOMIC MISSION CONTROL (Holographic Terminal + 360° Radar)       -->
 <!-- ====================================================================== -->
-### `01` &nbsp;Engineering Profile
+### `01` &nbsp;Atomic Mission Control
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-    <img src="./assets/about-dark.svg" alt="Engineering Profile and Core Domains" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-control-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mission-control-light.svg" />
+    <img src="./assets/mission-control-dark.svg" alt="Atomic Mission Control — Terminal Profile and 360 Degree Engineering Radar" width="100%" />
+  </picture>
+
+  <br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
   </picture>
 </div>
 
-<br />
-
 <!-- ====================================================================== -->
-<!-- TECH STACK BENTO MATRIX (Dark & Light Mode)                            -->
+<!-- 02 // TECH STACK BENTO MATRIX (Dark & Light Mode)                      -->
 <!-- ====================================================================== -->
 ### `02` &nbsp;Tech Stack Matrix
 
@@ -68,12 +78,18 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
     <img src="./assets/tech-stack-dark.svg" alt="Tech Stack Bento Matrix" width="100%" />
   </picture>
+
+  <br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
 </div>
 
-<br />
-
 <!-- ====================================================================== -->
-<!-- FEATURED PROJECTS (Starter 2x2 Bento — ready to customize anytime)     -->
+<!-- 03 // FEATURED PROJECTS (Starter 2x2 Bento — ready to customize)       -->
 <!-- ====================================================================== -->
 ### `03` &nbsp;Featured Projects
 
@@ -116,38 +132,52 @@
   </tr>
 </table>
 
-<br />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
 
 <!-- ====================================================================== -->
-<!-- HONORS & AWARDS (Competitive Informatics & Official Certificates)      -->
+<!-- 04 // HONORS & AWARDS (Medal Ribbon + Official Certificates)           -->
 <!-- ====================================================================== -->
 ### `04` &nbsp;Honors &amp; Awards
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/awards-header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/awards-header-light.svg" />
+    <img src="./assets/awards-header-dark.svg" alt="Honors and Awards Ribbon" width="100%" />
+  </picture>
+</div>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <br />
       <img src="./assets/certs/olympiad-2023.jpg" alt="Vietnam National Student Olympiad in Informatics 2023 — Honorable Mention (Pro Division)" width="100%" />
-      <br /><br />
-      <b>Vietnam National Student Olympiad in Informatics (2023)</b><br />
-      <sub><b>Honorable Mention — Pro Division</b> (Giải Khuyến khích Chuyên Tin)<br />Vietnam Association for Information Processing (VAIP) &amp; MOET</sub>
-      <br /><br />
+      <br />
+      <sub><b>Giải Khuyến khích Chuyên Tin</b> · Olympic Tin học SV Việt Nam 2023</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <br />
       <img src="./assets/certs/provincial-2022.jpg" alt="Nghe An Provincial Olympiad in Informatics 2022-2023 — Second Prize" width="100%" />
-      <br /><br />
-      <b>Nghe An Provincial Informatics Olympiad (2022–2023)</b><br />
-      <sub><b>Second Prize — Grade 12 Informatics</b> (Giải Nhì HSG Tỉnh Nghệ An)<br />Department of Education &amp; Training, Nghe An Province</sub>
-      <br /><br />
+      <br />
+      <sub><b>Giải Nhì Môn Tin học Lớp 12</b> · HSG Cấp Tỉnh Nghệ An 2022–2023</sub>
     </td>
   </tr>
 </table>
 
-<br />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
 
 <!-- ====================================================================== -->
-<!-- LIVE TELEMETRY & COSMIC CONTRIBUTION SNAKE                             -->
+<!-- 05 // LIVE TELEMETRY & COSMIC CONTRIBUTION SNAKE                       -->
 <!-- ====================================================================== -->
 ### `05` &nbsp;Telemetry &amp; Contribution Activity
 

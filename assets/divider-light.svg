@@ -1,0 +1,29 @@
+<svg width="1000" height="24" viewBox="0 0 1000 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="divTrackL" x1="0" y1="12" x2="1000" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.52"/>
+      <stop offset="75%" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeamL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="12" x2="980" y2="12" stroke="url(#divTrackL)" stroke-width="1.2"/>
+
+  <rect x="0" y="10.8" width="120" height="2.4" rx="1.2" fill="url(#pulseBeamL)">
+    <animateTransform attributeName="transform" type="translate" from="20 0" to="860 0" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.15;0.85;1" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(500, 12)">
+    <path d="M 0,-6 L 2,-2 L 6,0 L 2,2 L 0,6 L -2,2 L -6,0 L -2,-2 Z" fill="#0369A1">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

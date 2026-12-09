@@ -1,0 +1,39 @@
+<svg width="1000" height="24" viewBox="0 0 1000 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="divTrackD" x1="0" y1="12" x2="1000" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#C084FC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeamR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Cosmic Horizon Line -->
+  <line x1="20" y1="12" x2="980" y2="12" stroke="url(#divTrackD)" stroke-width="1.2"/>
+
+  <!-- Travelling Plasma Energy Spark -->
+  <rect x="0" y="10.8" width="120" height="2.4" rx="1.2" fill="url(#pulseBeamR)" filter="url(#divGlow)">
+    <animateTransform attributeName="transform" type="translate" from="20 0" to="860 0" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.15;0.85;1" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Central Atomic Diamond Star -->
+  <g transform="translate(500, 12)">
+    <path d="M 0,-6 L 2,-2 L 6,0 L 2,2 L 0,6 L -2,2 L -6,0 L -2,-2 Z" fill="#E0F2FE" filter="url(#divGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

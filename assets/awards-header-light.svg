@@ -1,0 +1,56 @@
+<svg width="1000" height="104" viewBox="0 0 1000 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Honors and Awards — Vietnam National Student Olympiad 2023 and Nghe An Provincial Informatics Olympiad">
+  <defs>
+    <linearGradient id="awBgGoldL" x1="0" y1="0" x2="492" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="awStrokeGoldL" x1="0" y1="0" x2="492" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="awBgCyanL" x1="0" y1="0" x2="492" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="awStrokeCyanL" x1="0" y1="0" x2="492" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT AWARD CARD -->
+  <g transform="translate(0, 1)">
+    <rect width="492" height="102" rx="16" fill="url(#awBgGoldL)" stroke="url(#awStrokeGoldL)" stroke-width="1.2"/>
+    <g transform="translate(44, 51)">
+      <circle r="24" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle r="28" fill="none" stroke="#D97706" stroke-opacity="0.28" stroke-dasharray="6 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 0,-12 L 3.5,-4 L 12,-3 L 5.5,2.8 L 7.4,11.5 L 0,7 L -7.4,11.5 L -5.5,2.8 L -12,-3 L -3.5,-4 Z" fill="#D97706"/>
+    </g>
+    <text x="86" y="30" fill="#B45309" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1.6">NATIONAL OLYMPIAD · 2023</text>
+    <text x="86" y="54" fill="#0F172A" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.2" font-weight="700">Vietnam Student Olympiad in Informatics</text>
+    <text x="86" y="76" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.2">
+      <tspan fill="#B45309" font-weight="700">Honorable Mention (Pro Division)</tspan> · VAIP &amp; MOET
+    </text>
+  </g>
+
+  <!-- RIGHT AWARD CARD -->
+  <g transform="translate(508, 1)">
+    <rect width="492" height="102" rx="16" fill="url(#awBgCyanL)" stroke="url(#awStrokeCyanL)" stroke-width="1.2"/>
+    <g transform="translate(44, 51)">
+      <circle r="24" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle r="28" fill="none" stroke="#4F46E5" stroke-opacity="0.28" stroke-dasharray="6 6">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 0,-12 L 10,-7.5 L 10,1.5 C 10,7.2 5.6,11.5 0,13.5 C -5.6,11.5 -10,7.2 -10,1.5 L -10,-7.5 Z" fill="#0284C7"/>
+      <path d="M -3.5,0.5 L -1,3 L 4,-2.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <text x="86" y="30" fill="#0369A1" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1.6">PROVINCIAL OLYMPIAD · 2022–2023</text>
+    <text x="86" y="54" fill="#0F172A" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.2" font-weight="700">Nghe An Provincial Informatics Olympiad</text>
+    <text x="86" y="76" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.2">
+      <tspan fill="#0369A1" font-weight="700">Second Prize (Grade 12)</tspan> · DOET Nghe An Province
+    </text>
+  </g>
+</svg>

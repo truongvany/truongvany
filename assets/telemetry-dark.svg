@@ -32,8 +32,8 @@
 
       <!-- Tile 2 -->
       <rect x="230" y="0" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
-      <text x="246" y="23" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">STARS EARNED</text>
-      <text x="246" y="47" fill="#22D3EE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">1</text>
+      <text x="246" y="23" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">CONTRIBUTIONS (1Y)</text>
+      <text x="246" y="47" fill="#22D3EE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800">37</text>
 
       <!-- Tile 3 -->
       <rect x="0" y="72" width="214" height="60" rx="11" fill="#0D1528" stroke="#1E293B"/>
@@ -58,12 +58,12 @@
     <g transform="translate(24, 56)">
       <rect x="0" y="0" width="444" height="12" rx="6" fill="#131E33"/>
       <g clip-path="url(#langBarClip_dark)">
-        <rect x="0.0" y="0" width="104.0" height="12" fill="#FBBF24"/>
-        <rect x="104.0" y="0" width="100.4" height="12" fill="#38BDF8"/>
-        <rect x="204.4" y="0" width="83.3" height="12" fill="#C084FC"/>
-        <rect x="287.7" y="0" width="55.7" height="12" fill="#F472B6"/>
-        <rect x="343.4" y="0" width="35.4" height="12" fill="#A5B4FC"/>
-        <rect x="378.7" y="0" width="65.3" height="12" fill="#64748B"/>
+        <rect x="0.0" y="0" width="104.4" height="12" fill="#FBBF24"/>
+        <rect x="104.4" y="0" width="100.3" height="12" fill="#38BDF8"/>
+        <rect x="204.7" y="0" width="83.2" height="12" fill="#C084FC"/>
+        <rect x="287.9" y="0" width="55.6" height="12" fill="#F472B6"/>
+        <rect x="343.5" y="0" width="35.3" height="12" fill="#A5B4FC"/>
+        <rect x="378.8" y="0" width="65.2" height="12" fill="#64748B"/>
       </g>
     </g>
 
@@ -72,7 +72,7 @@
     <g transform="translate(24, 96)">
       <circle cx="5" cy="5" r="4" fill="#FBBF24"/>
       <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
-      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">23.4%</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">23.5%</text>
     </g>
     <g transform="translate(258, 96)">
       <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
@@ -82,7 +82,7 @@
     <g transform="translate(24, 124)">
       <circle cx="5" cy="5" r="4" fill="#C084FC"/>
       <text x="17" y="9" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600">CSS</text>
-      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">18.8%</text>
+      <text x="206" y="9" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600">18.7%</text>
     </g>
     <g transform="translate(258, 124)">
       <circle cx="5" cy="5" r="4" fill="#F472B6"/>

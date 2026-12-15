@@ -1,0 +1,138 @@
+<svg width="1000" height="294" viewBox="0 0 1000 294" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flagship Project: GeoVault — First-Person 3D Smooth Voxel Archaeological Game on Cloudflare Edge">
+  <defs>
+    <linearGradient id="gvBgL" x1="0" y1="0" x2="1000" y2="294" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F0F9FF"/>
+    </linearGradient>
+
+    <linearGradient id="gvBorderL" x1="0" y1="0" x2="1000" y2="294" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="gvTitleShimmerL" x1="-30%" y1="0%" x2="130%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="40%" stop-color="#92400E"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="60%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+      <animate attributeName="x1" values="-120%;120%;120%" keyTimes="0;0.55;1" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="20%;260%;260%" keyTimes="0;0.55;1" dur="5.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <pattern id="gvGridL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#D97706" fill-opacity="0.14"/>
+    </pattern>
+
+    <clipPath id="gvClipL">
+      <rect x="1" y="1" width="998" height="292" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#gvClipL)">
+    <rect width="1000" height="294" fill="url(#gvBgL)"/>
+    <rect width="1000" height="294" fill="url(#gvGridL)"/>
+    <line x1="604" y1="22" x2="604" y2="272" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- LEFT ZONE -->
+    <g transform="translate(28, 24)">
+      <rect x="0" y="0" width="256" height="26" rx="13" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45"/>
+      <circle cx="15" cy="13" r="3.8" fill="#D97706">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="16.8" fill="#92400E" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1.2">FLAGSHIP 3D GAME · LIVE ON EDGE</text>
+
+      <text x="0" y="64" fill="url(#gvTitleShimmerL)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5">GEOVAULT</text>
+      <text x="164" y="62" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="16" font-weight="600">·  Kho Tàng Địa Tầng</text>
+
+      <text x="0" y="92" fill="#1E293B" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.2" font-weight="500">
+        First-person 3D Smooth Voxel (Marching Cubes) archaeological excavation game
+      </text>
+      <text x="0" y="112" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13">
+        &amp; Grand Museum of 24 Vietnamese artifacts spanning 2,700 years — powered by
+      </text>
+      <text x="0" y="132" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13">
+        unified Cloudflare Workers, D1 Cloud Save, and 2–4P Durable Objects Co-op.
+      </text>
+
+      <g transform="translate(0, 148)" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.4">
+        <text x="0" y="12" fill="#B45309" font-weight="600">◆ 3 Eras: Văn Lang–Đông Sơn · Chăm Pa · Imperial Capital</text>
+        <text x="0" y="30" fill="#0369A1" font-weight="600">◆ GPR Hot–Cold Radar · BFS Voxel Lightmap · 14 Acoustic Tracks · PC &amp; Mobile</text>
+      </g>
+
+      <g transform="translate(0, 194)">
+        <rect x="0" y="0" width="94" height="25" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.35"/>
+        <text x="47" y="16.2" text-anchor="middle" fill="#92400E" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="700">Three.js / R3F</text>
+
+        <rect x="102" y="0" width="110" height="25" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.35"/>
+        <text x="157" y="16.2" text-anchor="middle" fill="#0369A1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="700">Marching Cubes</text>
+
+        <rect x="220" y="0" width="84" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="262" y="16.2" text-anchor="middle" fill="#1E293B" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">TypeScript</text>
+
+        <rect x="312" y="0" width="74" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="349" y="16.2" text-anchor="middle" fill="#1E293B" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">React 19</text>
+
+        <rect x="394" y="0" width="132" height="25" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.32"/>
+        <text x="460" y="16.2" text-anchor="middle" fill="#92400E" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="700">Cloudflare Workers</text>
+      </g>
+
+      <g transform="translate(0, 225)">
+        <rect x="0" y="0" width="142" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="71" y="16.2" text-anchor="middle" fill="#334155" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">D1 + Durable Objects</text>
+
+        <rect x="150" y="0" width="90" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="195" y="16.2" text-anchor="middle" fill="#334155" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">WebSockets</text>
+
+        <rect x="248" y="0" width="102" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="299" y="16.2" text-anchor="middle" fill="#334155" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">Blender (.glb)</text>
+
+        <rect x="358" y="0" width="84" height="25" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="400" y="16.2" text-anchor="middle" fill="#334155" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="600">Web Audio</text>
+
+        <rect x="450" y="0" width="76" height="25" rx="6" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.35"/>
+        <text x="488" y="16.2" text-anchor="middle" fill="#065F46" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11" font-weight="700">Vitest</text>
+      </g>
+    </g>
+
+    <!-- RIGHT ZONE -->
+    <g transform="translate(628, 24)">
+      <g transform="translate(18, 18)">
+        <circle r="14" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45" stroke-width="1"/>
+        <circle r="4" fill="#D97706"/>
+        <circle r="5" stroke="#0284C7" stroke-width="1.2" fill="none" opacity="0">
+          <animate attributeName="r" values="4;17" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <text x="44" y="16" fill="#B45309" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.8" font-weight="700" letter-spacing="1.5">ENGINEERING METRICS</text>
+      <text x="44" y="32" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.8">3-TRACK ENGINE · STRICT TS 0 ERR</text>
+
+      <g transform="translate(0, 56)">
+        <rect x="0" y="0" width="166" height="82" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="14" y="22" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">VOXEL REBUILD</text>
+        <text x="14" y="51" fill="#0369A1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="24" font-weight="800">&lt; 3 ms</text>
+        <text x="14" y="69" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="10.8">17³ chunk · 60 FPS</text>
+
+        <rect x="178" y="0" width="166" height="82" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="192" y="22" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">UNIT TESTS</text>
+        <text x="192" y="51" fill="#059669" font-family="'Segoe UI',-apple-system,sans-serif" font-size="24" font-weight="800">115/115</text>
+        <text x="192" y="69" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="10.8">16 Vitest suites pass</text>
+
+        <rect x="0" y="94" width="166" height="82" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="14" y="116" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">EDGE CO-OP</text>
+        <text x="14" y="145" fill="#B45309" font-family="'Segoe UI',-apple-system,sans-serif" font-size="24" font-weight="800">2–4 P</text>
+        <text x="14" y="163" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="10.8">Durable Obj · 18 Hz WS</text>
+
+        <rect x="178" y="94" width="166" height="82" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+        <text x="192" y="116" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">3D PIPELINE</text>
+        <text x="192" y="145" fill="#6D28D9" font-family="'Segoe UI',-apple-system,sans-serif" font-size="24" font-weight="800">39 GLB</text>
+        <text x="192" y="163" fill="#475569" font-family="'Segoe UI',-apple-system,sans-serif" font-size="10.8">24 artifacts · 14 MP3</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="998" height="292" rx="18" stroke="url(#gvBorderL)" stroke-width="1.3"/>
+</svg>

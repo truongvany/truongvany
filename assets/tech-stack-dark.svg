@@ -1,26 +1,149 @@
-<svg width="1000" height="278" viewBox="0 0 1000 278" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech Stack Bento Matrix — Languages, Frontend, Backend, Databases, AI/ML, IoT">
+<svg width="1000" height="316" viewBox="0 0 1000 316" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kinetic Tech Stack Bento Matrix — Languages, Frontend, Backend, Databases, AI/ML, IoT">
   <defs>
-    <linearGradient id="tsBgD" x1="0" y1="0" x2="322" y2="130" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0A101F"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="tsBgD" x1="0" y1="0" x2="322" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#0E172A"/>
     </linearGradient>
-    <linearGradient id="tsStrokeD" x1="0" y1="0" x2="322" y2="130" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#334155" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.9"/>
+
+    <pattern id="tsDotD" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#94A3B8" fill-opacity="0.12"/>
+    </pattern>
+
+    <!-- Animated Shimmer Sweeps for Primary Chips & Energy Rails -->
+    <linearGradient id="shimmerCyan" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="3.6s" repeatCount="indefinite"/>
     </linearGradient>
+
+    <linearGradient id="shimmerBlue" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="4.1s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="4.1s" begin="0.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerIndigo" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C7D2FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="4.4s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="4.4s" begin="1.1s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerEmerald" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A7F3D0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="3.9s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="3.9s" begin="0.8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerViolet" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F5D0FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerAmber" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEF3C7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;200%" dur="3.8s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;300%" dur="3.8s" begin="0.3s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Circuit Bus Paths -->
+    <path id="busH" d="M 163 158 L 837 158"/>
+    <path id="busHRev" d="M 837 158 L 163 158"/>
+    <path id="busV1" d="M 163 144 L 163 172"/>
+    <path id="busV2" d="M 500 144 L 500 172"/>
+    <path id="busV3" d="M 837 144 L 837 172"/>
+
+    <filter id="tsGlowD" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClipD">
+      <rect width="322" height="142" rx="16"/>
+    </clipPath>
   </defs>
 
-  <!-- ================= ROW 1 ================= -->
+  <!-- ============================================================ -->
+  <!-- INTER-CARD NEURAL CIRCUIT DATA BUS (Animated Packets)        -->
+  <!-- ============================================================ -->
+  <g>
+    <line x1="163" y1="158" x2="837" y2="158" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="163" y1="144" x2="163" y2="172" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="500" y1="144" x2="500" y2="172" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="837" y1="144" x2="837" y2="172" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="1.2"/>
 
-  <!-- CARD 1: LANGUAGES -->
-  <g transform="translate(0, 1)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
+    <!-- Junction Nodes -->
+    <circle cx="163" cy="158" r="3" fill="#22D3EE"/>
+    <circle cx="500" cy="158" r="3.4" fill="#818CF8"/>
+    <circle cx="837" cy="158" r="3" fill="#FBBF24"/>
+
+    <!-- Travelling Luminous Data Orbs -->
+    <circle r="3.2" fill="#67E8F9" filter="url(#tsGlowD)">
+      <animateMotion dur="3.8s" repeatCount="indefinite">
+        <mpath href="#busH"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#C084FC" filter="url(#tsGlowD)">
+      <animateMotion dur="4.6s" begin="-1.4s" repeatCount="indefinite">
+        <mpath href="#busHRev"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.5" fill="#34D399" filter="url(#tsGlowD)">
+      <animateMotion dur="3.8s" begin="-1.9s" repeatCount="indefinite">
+        <mpath href="#busH"/>
+      </animateMotion>
+    </circle>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- ROW 1                                                        -->
+  <!-- ============================================================ -->
+
+  <!-- CARD 1: LANGUAGES (Cyan) -->
+  <g transform="translate(2, 2)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <!-- Animated Perimeter Energy Beam -->
+    <rect width="322" height="142" rx="16" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="-901" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header Sonar + Label + Mini Equalizer -->
     <circle cx="22" cy="26" r="4" fill="#22D3EE"/>
-    <text x="34" y="30" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">LANGUAGES</text>
+    <circle cx="22" cy="26" r="4" stroke="#22D3EE" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">LANGUAGES</text>
 
-    <!-- Row 1 Pills -->
-    <rect x="18" y="48" width="88" height="27" rx="7" fill="#112238" stroke="#22D3EE" stroke-opacity="0.35"/>
-    <text x="62" y="65.5" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
+    <g transform="translate(288, 20)">
+      <rect x="0" y="3" width="2.6" height="8" rx="1.3" fill="#22D3EE"><animate attributeName="height" values="3;10;4;9;3" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="8;1;7;2;8" dur="1.5s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="1" width="2.6" height="10" rx="1.3" fill="#38BDF8"><animate attributeName="height" values="10;4;11;5;10" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="1;7;0;6;1" dur="1.2s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="4" width="2.6" height="7" rx="1.3" fill="#67E8F9"><animate attributeName="height" values="5;10;3;8;5" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="6;1;8;3;6" dur="1.7s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- Pills Row 1 -->
+    <rect x="18" y="48" width="88" height="27" rx="7" fill="#0F253D" stroke="#22D3EE" stroke-opacity="0.55"/>
+    <rect x="18" y="48" width="88" height="27" rx="7" fill="url(#shimmerCyan)"/>
+    <text x="62" y="65.5" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">TypeScript</text>
 
     <rect x="114" y="48" width="86" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="157" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
@@ -28,7 +151,7 @@
     <rect x="208" y="48" width="68" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="242" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Python</text>
 
-    <!-- Row 2 Pills -->
+    <!-- Pills Row 2 -->
     <rect x="18" y="83" width="52" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="44" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Java</text>
 
@@ -40,22 +163,46 @@
 
     <rect x="214" y="83" width="62" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="245" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Kotlin</text>
+
+    <!-- Bottom Energy Rail -->
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="262" height="3.5" rx="1.75" fill="#22D3EE" opacity="0.65"/>
+    <rect x="18" y="124" width="262" height="3.5" rx="1.75" fill="url(#shimmerCyan)"/>
   </g>
 
-  <!-- CARD 2: FRONTEND -->
-  <g transform="translate(339, 1)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
-    <circle cx="22" cy="26" r="4" fill="#60A5FA"/>
-    <text x="34" y="30" fill="#60A5FA" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">FRONTEND</text>
+  <!-- CARD 2: FRONTEND & 3D (Sky Blue) -->
+  <g transform="translate(339, 2)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <rect width="322" height="142" rx="16" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="901" dur="6.6s" repeatCount="indefinite"/>
+    </rect>
 
-    <rect x="18" y="48" width="64" height="27" rx="7" fill="#13223D" stroke="#60A5FA" stroke-opacity="0.35"/>
-    <text x="50" y="65.5" text-anchor="middle" fill="#DBEAFE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">React</text>
+    <circle cx="22" cy="26" r="4" fill="#60A5FA"/>
+    <circle cx="22" cy="26" r="4" stroke="#60A5FA" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#60A5FA" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">FRONTEND &amp; 3D</text>
+
+    <g transform="translate(288, 20)">
+      <rect x="0" y="4" width="2.6" height="7" rx="1.3" fill="#60A5FA"><animate attributeName="height" values="7;3;10;5;7" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="4;8;1;6;4" dur="1.4s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="1" width="2.6" height="10" rx="1.3" fill="#93C5FD"><animate attributeName="height" values="4;11;5;9;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="7;0;6;2;7" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="3" width="2.6" height="8" rx="1.3" fill="#3B82F6"><animate attributeName="height" values="9;4;10;3;9" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="2;7;1;8;2" dur="1.3s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <rect x="18" y="48" width="64" height="27" rx="7" fill="#132645" stroke="#60A5FA" stroke-opacity="0.55"/>
+    <rect x="18" y="48" width="64" height="27" rx="7" fill="url(#shimmerBlue)"/>
+    <text x="50" y="65.5" text-anchor="middle" fill="#DBEAFE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">React</text>
 
     <rect x="90" y="48" width="102" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="141" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Tailwind CSS</text>
 
-    <rect x="200" y="48" width="98" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="249" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Three.js / R3F</text>
+    <rect x="200" y="48" width="98" height="27" rx="7" fill="#15243F" stroke="#60A5FA" stroke-opacity="0.38"/>
+    <text x="249" y="65.5" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Three.js / R3F</text>
 
     <rect x="18" y="83" width="96" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="66" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">HTML5 / CSS3</text>
@@ -65,16 +212,39 @@
 
     <rect x="232" y="83" width="64" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="264" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Figma</text>
+
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="256" height="3.5" rx="1.75" fill="#60A5FA" opacity="0.65"/>
+    <rect x="18" y="124" width="256" height="3.5" rx="1.75" fill="url(#shimmerBlue)"/>
   </g>
 
-  <!-- CARD 3: BACKEND & REALTIME -->
-  <g transform="translate(678, 1)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
-    <circle cx="22" cy="26" r="4" fill="#818CF8"/>
-    <text x="34" y="30" fill="#A5B4FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">BACKEND &amp; REALTIME</text>
+  <!-- CARD 3: BACKEND & REALTIME (Indigo) -->
+  <g transform="translate(676, 2)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <rect width="322" height="142" rx="16" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="-901" dur="7.1s" repeatCount="indefinite"/>
+    </rect>
 
-    <rect x="18" y="48" width="74" height="27" rx="7" fill="#191B3A" stroke="#818CF8" stroke-opacity="0.38"/>
-    <text x="55" y="65.5" text-anchor="middle" fill="#E0E7FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Node.js</text>
+    <circle cx="22" cy="26" r="4" fill="#818CF8"/>
+    <circle cx="22" cy="26" r="4" stroke="#818CF8" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#A5B4FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">BACKEND &amp; REALTIME</text>
+
+    <g transform="translate(288, 20)">
+      <rect x="0" y="2" width="2.6" height="9" rx="1.3" fill="#818CF8"><animate attributeName="height" values="9;4;11;5;9" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="2;7;0;6;2" dur="1.3s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="4" width="2.6" height="7" rx="1.3" fill="#A5B4FC"><animate attributeName="height" values="4;10;3;9;4" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="7;1;8;2;7" dur="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="1" width="2.6" height="10" rx="1.3" fill="#6366F1"><animate attributeName="height" values="10;5;9;4;10" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="1;6;2;7;1" dur="1.5s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <rect x="18" y="48" width="74" height="27" rx="7" fill="#1B1D42" stroke="#818CF8" stroke-opacity="0.58"/>
+    <rect x="18" y="48" width="74" height="27" rx="7" fill="url(#shimmerIndigo)"/>
+    <text x="55" y="65.5" text-anchor="middle" fill="#E0E7FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">Node.js</text>
 
     <rect x="100" y="48" width="88" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="144" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Express.js</text>
@@ -90,43 +260,91 @@
 
     <rect x="192" y="83" width="96" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="240" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">WebSockets</text>
+
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="248" height="3.5" rx="1.75" fill="#818CF8" opacity="0.65"/>
+    <rect x="18" y="124" width="248" height="3.5" rx="1.75" fill="url(#shimmerIndigo)"/>
   </g>
 
-  <!-- ================= ROW 2 ================= -->
+  <!-- ============================================================ -->
+  <!-- ROW 2                                                        -->
+  <!-- ============================================================ -->
 
-  <!-- CARD 4: DATABASES & CLOUD -->
-  <g transform="translate(0, 147)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
+  <!-- CARD 4: DATABASES & EDGE (Emerald) -->
+  <g transform="translate(2, 172)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <rect width="322" height="142" rx="16" stroke="#34D399" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="901" dur="6.4s" repeatCount="indefinite"/>
+    </rect>
+
     <circle cx="22" cy="26" r="4" fill="#34D399"/>
-    <text x="34" y="30" fill="#34D399" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">DATABASES &amp; CLOUD</text>
+    <circle cx="22" cy="26" r="4" stroke="#34D399" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.7s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.7s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#34D399" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">DATABASES &amp; EDGE</text>
 
-    <rect x="18" y="48" width="68" height="27" rx="7" fill="#0F2625" stroke="#34D399" stroke-opacity="0.35"/>
-    <text x="52" y="65.5" text-anchor="middle" fill="#D1FAE5" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">MySQL</text>
+    <g transform="translate(288, 20)">
+      <rect x="0" y="3" width="2.6" height="8" rx="1.3" fill="#34D399"><animate attributeName="height" values="5;11;4;9;5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="6;0;7;2;6" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="1" width="2.6" height="10" rx="1.3" fill="#6EE7B7"><animate attributeName="height" values="10;3;9;5;10" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="1;8;2;6;1" dur="1.3s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="4" width="2.6" height="7" rx="1.3" fill="#10B981"><animate attributeName="height" values="6;10;4;8;6" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="5;1;7;3;5" dur="1.5s" repeatCount="indefinite"/></rect>
+    </g>
 
-    <rect x="94" y="48" width="84" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="136" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">MongoDB</text>
+    <rect x="18" y="48" width="114" height="27" rx="7" fill="#0F2A26" stroke="#34D399" stroke-opacity="0.55"/>
+    <rect x="18" y="48" width="114" height="27" rx="7" fill="url(#shimmerEmerald)"/>
+    <text x="75" y="65.5" text-anchor="middle" fill="#D1FAE5" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">Cloudflare Edge</text>
 
-    <rect x="186" y="48" width="92" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="232" y="65.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">SQL Server</text>
+    <rect x="140" y="48" width="66" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="173" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">MySQL</text>
 
-    <rect x="18" y="83" width="74" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="55" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Firebase</text>
+    <rect x="214" y="48" width="84" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="256" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">MongoDB</text>
 
-    <rect x="100" y="83" width="64" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="132" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Vercel</text>
+    <rect x="18" y="83" width="90" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="63" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">SQL Server</text>
 
-    <rect x="172" y="83" width="116" height="27" rx="7" fill="#1F1810" stroke="#F59E0B" stroke-opacity="0.4"/>
-    <text x="230" y="100.5" text-anchor="middle" fill="#FDE68A" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Cloudflare Edge</text>
+    <rect x="116" y="83" width="76" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="154" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Firebase</text>
+
+    <rect x="200" y="83" width="66" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="233" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Vercel</text>
+
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="240" height="3.5" rx="1.75" fill="#34D399" opacity="0.65"/>
+    <rect x="18" y="124" width="240" height="3.5" rx="1.75" fill="url(#shimmerEmerald)"/>
   </g>
 
-  <!-- CARD 5: AI & MACHINE LEARNING -->
-  <g transform="translate(339, 147)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
-    <circle cx="22" cy="26" r="4" fill="#C084FC"/>
-    <text x="34" y="30" fill="#D8B4FE" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">AI &amp; MACHINE LEARNING</text>
+  <!-- CARD 5: AI & MACHINE LEARNING (Violet) -->
+  <g transform="translate(339, 172)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <rect width="322" height="142" rx="16" stroke="#C084FC" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="-901" dur="6.1s" repeatCount="indefinite"/>
+    </rect>
 
-    <rect x="18" y="48" width="92" height="27" rx="7" fill="#211638" stroke="#C084FC" stroke-opacity="0.38"/>
-    <text x="64" y="65.5" text-anchor="middle" fill="#F3E8FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">TensorFlow</text>
+    <circle cx="22" cy="26" r="4" fill="#C084FC"/>
+    <circle cx="22" cy="26" r="4" stroke="#C084FC" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.5s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.5s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#D8B4FE" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">AI &amp; MACHINE LEARNING</text>
+
+    <g transform="translate(288, 20)">
+      <rect x="0" y="2" width="2.6" height="9" rx="1.3" fill="#C084FC"><animate attributeName="height" values="8;3;11;5;8" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="3;8;0;6;3" dur="1.4s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="4" width="2.6" height="7" rx="1.3" fill="#E879F9"><animate attributeName="height" values="4;10;6;9;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="7;1;5;2;7" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="1" width="2.6" height="10" rx="1.3" fill="#A855F7"><animate attributeName="height" values="10;4;8;3;10" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="1;7;3;8;1" dur="1.2s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <rect x="18" y="48" width="92" height="27" rx="7" fill="#24163F" stroke="#C084FC" stroke-opacity="0.58"/>
+    <rect x="18" y="48" width="92" height="27" rx="7" fill="url(#shimmerViolet)"/>
+    <text x="64" y="65.5" text-anchor="middle" fill="#F3E8FF" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">TensorFlow</text>
 
     <rect x="118" y="48" width="94" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="165" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Scikit-learn</text>
@@ -139,16 +357,39 @@
 
     <rect x="96" y="83" width="96" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="144" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Data Mining</text>
+
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="228" height="3.5" rx="1.75" fill="#C084FC" opacity="0.65"/>
+    <rect x="18" y="124" width="228" height="3.5" rx="1.75" fill="url(#shimmerViolet)"/>
   </g>
 
-  <!-- CARD 6: IOT & DEV TOOLING -->
-  <g transform="translate(678, 147)">
-    <rect width="322" height="130" rx="16" fill="url(#tsBgD)" stroke="url(#tsStrokeD)" stroke-width="1.1"/>
-    <circle cx="22" cy="26" r="4" fill="#FBBF24"/>
-    <text x="34" y="30" fill="#FCD34D" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">IOT &amp; DEV TOOLING</text>
+  <!-- CARD 6: IOT & DEV TOOLING (Amber) -->
+  <g transform="translate(676, 172)">
+    <g clip-path="url(#cardClipD)">
+      <rect width="322" height="142" fill="url(#tsBgD)"/>
+      <rect width="322" height="142" fill="url(#tsDotD)"/>
+    </g>
+    <rect width="322" height="142" rx="16" stroke="#1E293B" stroke-width="1.1"/>
+    <rect width="322" height="142" rx="16" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="90 811" stroke-linecap="round" filter="url(#tsGlowD)" opacity="0.88">
+      <animate attributeName="stroke-dashoffset" from="0" to="901" dur="7.4s" repeatCount="indefinite"/>
+    </rect>
 
-    <rect x="18" y="48" width="66" height="27" rx="7" fill="#272013" stroke="#FBBF24" stroke-opacity="0.35"/>
-    <text x="51" y="65.5" text-anchor="middle" fill="#FEF3C7" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">ESP32</text>
+    <circle cx="22" cy="26" r="4" fill="#FBBF24"/>
+    <circle cx="22" cy="26" r="4" stroke="#FBBF24" stroke-width="1.1" fill="none">
+      <animate attributeName="r" values="4;11" dur="2.6s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.6s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" fill="#FCD34D" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">IOT &amp; DEV TOOLING</text>
+
+    <g transform="translate(288, 20)">
+      <rect x="0" y="3" width="2.6" height="8" rx="1.3" fill="#FBBF24"><animate attributeName="height" values="6;11;4;8;6" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="5;0;7;3;5" dur="1.5s" repeatCount="indefinite"/></rect>
+      <rect x="5" y="1" width="2.6" height="10" rx="1.3" fill="#FDE68A"><animate attributeName="height" values="10;4;10;5;10" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="1;7;1;6;1" dur="1.3s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="4" width="2.6" height="7" rx="1.3" fill="#F59E0B"><animate attributeName="height" values="4;9;3;10;4" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="7;2;8;1;7" dur="1.7s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <rect x="18" y="48" width="66" height="27" rx="7" fill="#2A2011" stroke="#FBBF24" stroke-opacity="0.58"/>
+    <rect x="18" y="48" width="66" height="27" rx="7" fill="url(#shimmerAmber)"/>
+    <text x="51" y="65.5" text-anchor="middle" fill="#FEF3C7" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="700">ESP32</text>
 
     <rect x="92" y="48" width="76" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="130" y="65.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">ESP8266</text>
@@ -162,7 +403,11 @@
     <rect x="122" y="83" width="94" height="27" rx="7" fill="#131E33" stroke="#334155"/>
     <text x="169" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Git / GitHub</text>
 
-    <rect x="224" y="83" width="76" height="27" rx="7" fill="#131E33" stroke="#334155"/>
-    <text x="262" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Postman</text>
+    <rect x="224" y="83" width="68" height="27" rx="7" fill="#131E33" stroke="#334155"/>
+    <text x="258" y="100.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI',-apple-system,sans-serif" font-size="11.5" font-weight="600">Vitest</text>
+
+    <rect x="18" y="124" width="286" height="3.5" rx="1.75" fill="#132238"/>
+    <rect x="18" y="124" width="222" height="3.5" rx="1.75" fill="#FBBF24" opacity="0.65"/>
+    <rect x="18" y="124" width="222" height="3.5" rx="1.75" fill="url(#shimmerAmber)"/>
   </g>
 </svg>

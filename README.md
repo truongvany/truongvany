@@ -95,34 +95,19 @@
 
 <div align="center">
   <a href="https://geovault.geovault-worker.workers.dev" title="Play GeoVault Live on Cloudflare Workers">
-    <img src="./assets/projects/geovault-keyart.jpg" alt="GeoVault — Kho Tàng Địa Tầng | First-Person 3D Smooth Voxel Archaeological Game" width="100%" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://github.com/truongvany/GeoVault">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/geovault-spotlight-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/geovault-spotlight-light.svg" />
-      <img src="./assets/geovault-spotlight-dark.svg" alt="GeoVault Flagship Spotlight — 3D Marching Cubes Voxel Engine & Cloudflare Edge Co-op" width="100%" />
+      <img src="./assets/geovault-spotlight-dark.svg" alt="GeoVault — First-Person 3D Smooth Voxel Archaeological Game & Cloudflare Edge Co-op" width="100%" />
     </picture>
   </a>
 
-  <br /><br />
-
-  <p align="center">
-    <a href="https://geovault.geovault-worker.workers.dev">
-      <img src="https://img.shields.io/badge/%E2%96%B6_PLAY_LIVE_DEMO-Cloudflare_Workers-F59E0B?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=141118" alt="Play GeoVault Live Demo" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/truongvany/GeoVault">
-      <img src="https://img.shields.io/badge/SOURCE_CODE-truongvany%2FGeoVault-0F172A?style=for-the-badge&logo=github&logoColor=FDE68A&labelColor=0A101F" alt="GeoVault GitHub Repository" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/truongvany/GeoVault">
-      <img src="https://img.shields.io/badge/VITEST-115%2F115_PASSED-0F2625?style=for-the-badge&logo=vitest&logoColor=34D399&labelColor=0A101F" alt="115/115 Vitest Passed" />
-    </a>
-  </p>
+  <br />
+  <sub>
+    <a href="https://geovault.geovault-worker.workers.dev"><b>Play Live Demo &rarr;</b></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/truongvany/GeoVault"><b>Source Code &rarr;</b></a>
+  </sub>
 </div>
 
 <br />
